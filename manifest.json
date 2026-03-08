@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Duplicate Warden",
+  "version": "1.0",
+  "description": "Detect duplicate downloads",
+
+  "permissions": [
+    "downloads",
+    "downloads.open",
+    "storage",
+    "notifications",
+    "tabs"
+  ],
+
+  "background": {
+    "service_worker": "serviceWorker.js"
+  },
+
+  "action": {
+    "default_title": "Duplicate Warden"
+  },
+
+  "icons": {
+    "128": "icon.png"
+  }
+}
